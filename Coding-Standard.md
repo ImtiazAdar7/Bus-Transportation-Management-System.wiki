@@ -12,7 +12,7 @@ For Boolean-type variables that start with “has,” “have,” or “is,” w
 isSingle = False
 hasExisted = True
 
-**### Constants Name:**
+### **Constants Name:**
 Constants will be defined in a separate module, and we will import them into our classes when needed. They will be written in uppercase letters, and multiple words will be joined with underscores.
 **Example:**
 PASSWORD
@@ -24,7 +24,7 @@ Method names will follow _**snake_case**_, since it is the most suitable convent
 def imtiaz_adar(hobby):
     print(f’Imtiaz loves to do {hobby}’)
 
-**### Package and Module Name:**
+### **Package and Module Name:**
 Package and module names will also follow the _**lowercase_with_underscores**_ convention.
 
 ### **Class Name:**
@@ -36,7 +36,7 @@ class UserAuthentication:
     def print_name(self):
         print(self.name)
 
-**### Exception Name:**
+### **Exception Name:**
 In Python, all exceptions are classes, so we will follow the class naming convention here as well.
 However, if the exception represents an error, we should use the suffix _**“Error”**_.
 **Example:**
