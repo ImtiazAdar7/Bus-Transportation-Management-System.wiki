@@ -22,7 +22,8 @@ EMAIL_ID
 ### **Method Name:**
 Method names will follow _**snake_case**_, since it is the most suitable convention for Python.  
 **Example:**
-def imtiaz_adar(hobby):  
+```
+def imtiaz_adar(hobby):
     print(f’Imtiaz loves to do {hobby}’)
 
 ### **Package and Module Name:**
@@ -31,7 +32,8 @@ Package and module names will also follow the _**lowercase_with_underscores**_ c
 ### **Class Name:**
 We will follow the python’s preferred way to declare a class, and that is _**PascalCase**_.  
 **Example:**
-class UserAuthentication:  
+```
+class UserAuthentication: 
     def __init__(self):  
         self.name = “Imtiaz”  
     def print_name(self):  
@@ -41,16 +43,18 @@ class UserAuthentication:
 In Python, all exceptions are classes, so we will follow the class naming convention here as well.
 However, if the exception represents an error, we should use the suffix _**“Error”**_.  
 **Example:**
-try:  
+```
+try:
     pass  
-except EOFError:  
+except EOFError:
     print(‘Error’)
 
 ### **Indentation:**
 We would use 4 space/ 1 Tab per indentation level.  
 **Example:**
-if age >=18:  
-....print(‘Congratulations’)  
+```
+if age >=18:
+....print(‘Congratulations’)
 ....print(‘Bye’)
 
 
