@@ -4,15 +4,15 @@ required for generating and maintaining the project’s technical documentation.
 Transport Management System, two documentation tools were evaluated, Sphinx and pdoc. 
 Both are commonly used in Python-based projects for creating developer and API 
 documentation.  
-## **Sphinx **
+## **Sphinx**
 Sphinx is a powerful documentation generator originally created for the Python language, but 
 widely used across many software projects. It converts reStructuredText (or Markdown) files 
 into organized, navigable documentation in various output formats such as HTML, PDF, 
 LaTeX, and ePub. 
-## **Advantages of Sphinx: **
+## **Advantages of Sphinx:**
 Extensive Output Options: Can produce multiple formats including HTML, PDF, and LaTeX, 
 suitable for both online and offline documentation. 
-### **Highly Customizable: **Supports theming, extensions, and custom templates for styling and 
+### **Highly Customizable:** Supports theming, extensions, and custom templates for styling and 
 structure. 
 ### **Automatic API Documentation:** With extensions like sphinx.ext.autodoc, it can automatically 
 extract documentation from Python docstrings. 
@@ -22,11 +22,11 @@ functions, classes, and modules, improving readability and navigation.
 online documentation hosting and version control. 
 ### **Version Control Friendly:** Works well with Git-based repositories, enabling easy updates and 
 collaborative editing. 
-## **pdoc **
+## **pdoc**
 pdoc is a lightweight and modern documentation generator for Python projects that 
 automatically produces clean, minimal, and easy-to-read HTML pages directly from 
 docstrings. It focuses primarily on simplicity and minimal configuration. 
-### **Advantages of pdoc: **
+### **Advantages of pdoc:**
 ### **Simplicity:** Quick setup and automatic generation of HTML documentation directly from 
 source code. 
 ### **Lightweight:** Minimal configuration required, ideal for small to medium-sized projects. 
