@@ -25,7 +25,7 @@ Method names will follow _**snake_case**_, since it is the most suitable convent
 ```
 def imtiaz_adar(hobby):
     print(f’Imtiaz loves to do {hobby}’)
-
+```
 ### **Package and Module Name:**
 Package and module names will also follow the _**lowercase_with_underscores**_ convention.
 
@@ -39,6 +39,7 @@ class UserAuthentication:
     def print_name(self):  
         print(self.name)
 
+```
 ### **Exception Name:**
 In Python, all exceptions are classes, so we will follow the class naming convention here as well.
 However, if the exception represents an error, we should use the suffix _**“Error”**_.  
@@ -48,7 +49,7 @@ try:
     pass  
 except EOFError:
     print(‘Error’)
-
+```
 ### **Indentation:**
 We would use 4 space/ 1 Tab per indentation level.  
 **Example:**
@@ -56,6 +57,6 @@ We would use 4 space/ 1 Tab per indentation level.
 if age >=18:
 ....print(‘Congratulations’)
 ....print(‘Bye’)
-
+```
 
 <img width="1568" height="793" alt="display" src="https://github.com/user-attachments/assets/b179a2f6-49ce-44f1-a5e3-fe1b2d5e381b" />
