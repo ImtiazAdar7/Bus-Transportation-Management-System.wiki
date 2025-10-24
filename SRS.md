@@ -333,7 +333,8 @@
  • Only admins can view sensitive system and financial data.  
  • The system logs all administrative changes for accountability.       
 
-**3.2 NonFunctional Requirements**
+**3.2 Non-Functional Requirements**  
+
  • **Performance Requirements**  - Thesystem should handle a moderate number of concurrent users without performance degradation.  – Response time for most operations (e.g., booking, search) should not exceed 3 seconds under normal load.  – Database queries should be optimized to minimize latency during route or booking retrieval.  
 
  • **Security Requirements**  - All communications between client and server must be encrypted using HTTPS.  – Passwords and sensitive data must be hashed and stored securely.  – Only authenticated users should access system functionalities therefore, role-based access control (RBAC) must prevent unauthorized actions.  – User sessions should automatically expire after a set period of inactivity.  
