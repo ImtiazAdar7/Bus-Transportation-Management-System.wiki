@@ -2,5 +2,5 @@
 `1921382642: Sakibur Rahman Somoy`
 
 # Diagram: Use Case
-<img width="1087" height="710" alt="Image" src="https://github.com/user-attachments/assets/f6565dfc-d0e2-4257-a303-e2c0d6c320c3" />
+<img width="1228" height="935" alt="Image" src="https://github.com/user-attachments/assets/bf411a89-e878-474b-bfa0-6e132dcc4cfb" />
 
